@@ -39,9 +39,9 @@
 <table>
   <thead><tr><th align="left" width="760">WeChat Articles</th><th align="center" width="150">Douyin Videos</th></tr></thead>
   <tbody>
-    <tr><td><a href="https://mp.weixin.qq.com/s/s4tUjfDMY8XwfXWHW6VWFA">Is DeepSeek Cooking Up Something Bigger? Testing V4.1 Flash 1214</a></td><td align="center"><a href="https://www.douyin.com/video/7719416527723744555">Watch</a></td></tr>
-    <tr><td><a href="https://mp.weixin.qq.com/s/hseYQ-HLdgSYe4llFJMadg">Anthropic Took the World’s Knowledge for Free, Then Locked the Door</a></td><td align="center"><a href="https://www.douyin.com/video/7721592572535115048">Watch</a></td></tr>
-    <tr><td><a href="https://mp.weixin.qq.com/s/tF_h-PJ8olXkKmaDBbmDXw">AI Progress Will Accelerate Tenfold in 2027</a></td><td align="center"><a href="https://www.douyin.com/video/7721355871426497846">Watch</a></td></tr>
-    <tr><td><a href="https://mp.weixin.qq.com/s/0co0EV1qVHMB0DZcnsoD7Q">December AI Roundup — Sit Back and Let AI Do the Work</a></td><td align="center"><a href="https://www.douyin.com/video/7720121635440692518">Watch</a></td></tr>
+    <tr><td><a href="https://mp.weixin.qq.com/s/s4tUjfDMY8XwfXWHW6VWFA">感觉梁叔叔在憋个大的，Deepseek v4.1 flash 1214实测</a></td><td align="center"><a href="https://www.douyin.com/video/7719416527723744555">Watch</a></td></tr>
+    <tr><td><a href="https://mp.weixin.qq.com/s/hseYQ-HLdgSYe4llFJMadg">白嫖知识再锁门，Anthropic再次刷新了自己的下限</a></td><td align="center"><a href="https://www.douyin.com/video/7721592572535115048">Watch</a></td></tr>
+    <tr><td><a href="https://mp.weixin.qq.com/s/tF_h-PJ8olXkKmaDBbmDXw">人工智能将在2027年加速10倍</a></td><td align="center"><a href="https://www.douyin.com/video/7721355871426497846">Watch</a></td></tr>
+    <tr><td><a href="https://mp.weixin.qq.com/s/0co0EV1qVHMB0DZcnsoD7Q">严肃进入大瘫坐时代，12 月 AI 新闻大赏</a></td><td align="center"><a href="https://www.douyin.com/video/7720121635440692518">Watch</a></td></tr>
   </tbody>
 </table>
