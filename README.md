@@ -34,7 +34,7 @@
 
 ## Articles & Videos
 
-**WeChat**&nbsp; André Is a Tree &nbsp; · &nbsp; **Douyin**&nbsp; [Little Tree](https://www.douyin.com/user/MS4wLjABAAAACBRNnp51dbObt18RuFuH6HbpW8irOdRvBndtB0_3_Ej-Ia2iKs5gXvt8X401GUuF) `92905075150`
+**WeChat**&nbsp; 安德烈是一颗樹 &nbsp; · &nbsp; **Douyin**&nbsp; [小樹](https://www.douyin.com/user/MS4wLjABAAAACBRNnp51dbObt18RuFuH6HbpW8irOdRvBndtB0_3_Ej-Ia2iKs5gXvt8X401GUuF) `92905075150`
 
 <table>
   <thead><tr><th align="left" width="760">WeChat Articles</th><th align="center" width="150">Douyin Videos</th></tr></thead>
