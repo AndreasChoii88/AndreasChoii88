@@ -19,7 +19,7 @@
 <h3 align="center">👨‍💻 About Me</h3>
 
 <p align="center">
-  I focus on <strong>AI agents</strong> and <strong>AI application engineering</strong>.<br>
+  I’m an <strong>AI Builder</strong> and <strong>Independent Developer</strong>.<br>
   Passionate about <strong>open source</strong> — building and contributing to the AI agent ecosystem.
 </p>
 
