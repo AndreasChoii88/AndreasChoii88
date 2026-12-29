@@ -32,7 +32,7 @@
 | [**FRAME**](https://github.com/AndreasChoii88/frame-product-studio) | Turns one product photo into studio and lifestyle shots in multiple aspect ratios. |
 | [**Discuss Before Code**](https://github.com/AndreasChoii88/discuss-before-code) | Tells Codex and Claude Code to clarify requirements and wait for approval before coding. |
 
-## 📖 Article
+## 📖 Articles
 
 **WeChat Article**&nbsp; 安德烈是一颗樹
 
