@@ -19,8 +19,8 @@
 <h3 align="center">👨‍💻 About Me</h3>
 
 <p align="center">
-  🔭 I focus on <strong>AI agents</strong> and <strong>AI application engineering</strong>.<br>
-  🌱 Passionate about <strong>open source</strong> — building and contributing to the AI agent ecosystem.
+  I focus on <strong>AI agents</strong> and <strong>AI application engineering</strong>.<br>
+  Passionate about <strong>open source</strong> — building and contributing to the AI agent ecosystem.
 </p>
 
 ## Toolbox
