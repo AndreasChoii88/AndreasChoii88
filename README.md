@@ -23,7 +23,7 @@
   🌱 Passionate about <strong>open source</strong> — building and contributing to the AI agent ecosystem.
 </p>
 
-## My Toolbox
+## Toolbox
 
 | Project | Summary |
 | :--- | :--- |
@@ -32,7 +32,7 @@
 | [**FRAME**](https://github.com/AndreasChoii88/frame-product-studio) | Turns one product photo into studio and lifestyle shots in multiple aspect ratios. |
 | [**Discuss Before Code**](https://github.com/AndreasChoii88/discuss-before-code) | Tells Codex and Claude Code to clarify requirements and wait for approval before coding. |
 
-## Articles & Videos
+## Article
 
 **WeChat Article**&nbsp; 安德烈是一颗樹
 
